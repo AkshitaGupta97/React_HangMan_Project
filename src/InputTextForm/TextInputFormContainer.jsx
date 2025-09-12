@@ -18,7 +18,7 @@ function TextInputFormContainer(){
         console.log("form Input is : ", value);
         if(value){
             setTimeout(() => {
-                navigate(`/play?text=${value}`)
+                navigate(`/play`, {state : {wordSelected: value} });
             }, 2000)
         }
     }

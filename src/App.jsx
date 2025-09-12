@@ -19,7 +19,7 @@ function App() {
 
      <Routes>
       <Route path='/' element={< Navigate to="/start" />}  />
-       <Route path='/start' element={<StartGame />} />
+      <Route path='/start' element={<StartGame />} />
       <Route path='/play' element={<PlayGame />} />
      </Routes>
       
@@ -29,6 +29,3 @@ function App() {
   )
 }
 export default App;
-
-
-
