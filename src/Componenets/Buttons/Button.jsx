@@ -20,9 +20,9 @@ function getButtonStyle(styleType){
     }
 }
 
-function Button({text,  onClickHandler, styleType="primary"}) {
+function Button({text, type="button",  onClickHandler, styleType="primary"}) {
     return(
-       <button onClick={onClickHandler} className={` ${getButtonStyle(styleType)} mt-6`} >
+       <button type={type} onClick={onClickHandler} className={` ${getButtonStyle(styleType)} mt-6`} >
             {text}
        </button>
     )

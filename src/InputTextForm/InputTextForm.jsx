@@ -1,13 +1,14 @@
 import Button from "../Componenets/Buttons/Button";
 import TextInput from "../TextInput/TextInput";
 
-function InputTextForm({typeText, SubmitEvent, onTextInputChange, handleShowHideButton}) {
+function InputTextForm({typeText, value, SubmitEvent, onTextInputChange, handleShowHideButton}) {
 
     return (
-        <form onSubmit={SubmitEvent} className="w-full max-w-md mx-auto p-6 bg-gray-800 rounded-lg shadow-lg">
+        <form onSubmit={SubmitEvent} className="w-full max-w-md mx-auto px-20 py-10 bg-gray-800 rounded-lg shadow-lg">
             <div>
                 <TextInput
                     type={typeText}
+                    value={value}
                     label="Enter Your Word..."
                     placeholder="Type here..."
                     onChangeHandler={onTextInputChange}
@@ -16,6 +17,7 @@ function InputTextForm({typeText, SubmitEvent, onTextInputChange, handleShowHide
 
             <div>
                 <Button 
+                    type="button"
                     styleType={typeText === "password" ? "show" : "hide"}
                     text={typeText === "password" ? "Show" : "Hide"}
                     onClickHandler={handleShowHideButton}
@@ -24,6 +26,7 @@ function InputTextForm({typeText, SubmitEvent, onTextInputChange, handleShowHide
 
             <div>
                 <Button 
+                    type="submit"
                     styleType="secondary"
                     text="Submit"
                 />
