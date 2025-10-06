@@ -11,7 +11,6 @@ function TextInputFormContainer(){
 
     const navigate = useNavigate(); // useNavigate is a hook that returns a navigate function
 
-
     function SubmitEvent(event) {
         event.preventDefault();
         // Handle form submission logic here

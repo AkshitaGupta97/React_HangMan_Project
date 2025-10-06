@@ -10,7 +10,7 @@ export function getMaskedCharacter(originalWord, guessedLetter){
     const guessedLetterSet = new Set(guessedLetter);
 
     const result = originalWord.toUpperCase().split('').map(char => {
-        if(guessedLetter.has(char)){
+        if(guessedLetterSet.has(char)){
             return char;
         }
         else {
@@ -18,10 +18,10 @@ export function getMaskedCharacter(originalWord, guessedLetter){
         }
     });
     return result;
+
     /*
     originalWord = 'xyz' => XYZ => split = ['X', 'Y', 'Z']  -> by using split we get array of characters. 
     if(guessedLetter.has(char)) =>  x, y else _
-    
     */
 
 
